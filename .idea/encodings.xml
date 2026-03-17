@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/__init__.py" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/config/__init__.py" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/config/config.ini" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/config/operationConfig.py" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/config/setting.py" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/conftest.py" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/data/__init__.py" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/data/addUser.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/data/apiType.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/data/commitOrder.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/data/deleteUser.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/data/getProductList.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/data/loginName.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/data/login_dw.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/data/orderPay.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/data/productDetail.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/data/queryUser.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/data/updateUser.yaml" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/log/__init__.py" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/pytest.ini" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/requirements.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/tests/__init__.py" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/tests/conftest.py" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/tests/test_debug_api.py" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/tests/test_productList.py" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/utils/__init__.py" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/utils/assertions.py" charset="GBK" />
+  </component>
+</project>

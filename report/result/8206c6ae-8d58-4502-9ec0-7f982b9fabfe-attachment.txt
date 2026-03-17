@@ -1,0 +1,17 @@
+INFO     utils.logUtil:conftest.py:20 -------------接口测试开始--------------
+INFO     utils.logUtil:RequestUtil.py:136 接口名称：提交订单
+INFO     utils.logUtil:RequestUtil.py:137 请求地址：http://127.0.0.1:8787/coupApply/cms/placeAnOrder
+INFO     utils.logUtil:RequestUtil.py:138 请求方式：post
+INFO     utils.logUtil:RequestUtil.py:139 测试用例名称：提交订单
+INFO     utils.logUtil:RequestUtil.py:140 请求头：{'Content-Type': 'application/json;charset=UTF-8'}
+INFO     utils.logUtil:RequestUtil.py:141 Cookie：None
+INFO     utils.logUtil:RequestUtil.py:148 请求参数：{'json': {'goods_id': '56996760797', 'number': 2, 'propertyChildIds': '2:9', 'inviter_id': '127839112', 'price': '128', 'freight_insurance': '0.0', 'discount_code': '002399', 'consignee_info': {'name': '张三', 'phone': 13800000000, 'address': '北京市海淀区西三环北路74号院4栋3单元1008'}}}
+INFO     utils.logUtil:RequestUtil.py:109 接口返回信息：{"crateTime":"2026-03-17 16:36:57","error":"","error_code":"0000","message":"提交订单成功","orderNumber":"192657893184801866119","translate_language":"zh-CN","userId":"7939656308589469743"}
+
+INFO     utils.logUtil:yaml_util.py:123 提取接口的返回值：
+INFO     utils.logUtil:yaml_util.py:123 提取接口的返回值：
+INFO     utils.logUtil:assertions.py:169 yaml文件预期结果：[{'eq': {'message': '提交订单成功'}}, {'eq': {'error_code': '0000'}}]
+INFO     utils.logUtil:assertions.py:67 相等断言成功：接口实际结果：{'message': '提交订单成功'}，等于预期结果：{'message': '提交订单成功'}
+INFO     utils.logUtil:assertions.py:67 相等断言成功：接口实际结果：{'error_code': '0000'}，等于预期结果：{'error_code': '0000'}
+INFO     utils.logUtil:assertions.py:197 测试成功
+INFO     utils.logUtil:conftest.py:22 -------------接口测试结束--------------

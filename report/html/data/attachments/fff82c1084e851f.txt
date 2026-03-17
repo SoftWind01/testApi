@@ -1,0 +1,15 @@
+INFO     utils.logUtil:conftest.py:20 -------------接口测试开始--------------
+INFO     utils.logUtil:RequestUtil.py:136 接口名称：订单支付
+INFO     utils.logUtil:RequestUtil.py:137 请求地址：http://127.0.0.1:8787/coupApply/cms/orderPay
+INFO     utils.logUtil:RequestUtil.py:138 请求方式：post
+INFO     utils.logUtil:RequestUtil.py:139 测试用例名称：订单支付
+INFO     utils.logUtil:RequestUtil.py:140 请求头：{'Content-Type': 'application/json;charset=UTF-8'}
+INFO     utils.logUtil:RequestUtil.py:141 Cookie：None
+INFO     utils.logUtil:RequestUtil.py:148 请求参数：{'json': {'orderNumber': '192657893184801866119', 'userId': '7939656308589469743', 'timeStamp': '1773736617'}}
+INFO     utils.logUtil:RequestUtil.py:109 接口返回信息：{"createTime":"2026-03-17 16:36:57","error":"","error_code":"0000","message":"订单支付成功","translate_language":"zh-CN"}
+
+INFO     utils.logUtil:assertions.py:169 yaml文件预期结果：[{'contains': {'message': '订单支付成功'}}, {'contains': {'error_code': '0000'}}]
+INFO     utils.logUtil:assertions.py:44 字符串包含断言成功：预期结果【订单支付成功】,实际结果【订单支付成功】
+INFO     utils.logUtil:assertions.py:44 字符串包含断言成功：预期结果【0000】,实际结果【0000】
+INFO     utils.logUtil:assertions.py:197 测试成功
+INFO     utils.logUtil:conftest.py:22 -------------接口测试结束--------------
